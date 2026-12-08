@@ -10,7 +10,7 @@
 		<classes>
 
 
-	        <class name="biz.promanage.tests.LeadPageTest" />
+	       <class name="biz.promanage.tests.LeadPageTest" />
 			<class name="biz.promanage.tests.UserLoginTest" />
 		    <class name="biz.promanage.tests.GlobalFilterTest" />
 			<class name="biz.promanage.tests.LeaderBoardPageTest" />
@@ -18,12 +18,13 @@
 			<class name="biz.promanage.tests.CustomGroupTest" /> 
 		    <class name="biz.promanage.tests.UserManagementTest" />
 		    <class name="biz.promanage.tests.AlignTest" />
-	        <class name="biz.promanage.tests.NavigationBarTest" />
+	         <class name="biz.promanage.tests.NavigationBarTest" />
 			<class name="biz.promanage.tests.TicketAutomationTest" />
 			<class name="biz.promanage.tests.ReviewListingTest" />
 			<class name="biz.promanage.tests.RatingGoalsTest" />
 		    <class name="biz.promanage.tests.UserSettingTest" />
 		    <class name="biz.promanage.tests.InsightsCallsTest" />
+		    <class name="biz.promanage.tests.InsightsReviewsTest" />
 
 
 		</classes>
