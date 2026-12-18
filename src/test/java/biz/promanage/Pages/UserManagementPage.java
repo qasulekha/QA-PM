@@ -25,7 +25,7 @@ public class UserManagementPage extends BasePage {
     By SEARCH = By.xpath("(//input[@placeholder='Search with name, email or phone number'])[1]");
     By DELETE = By.xpath("(//button[@class='sk-button sk-round sk-no-shadow'])[4]");
     By SAVE = By.xpath("//button[text()='Save Profile']");
-    By OK_BUTTON = By.xpath("(//button[@class='sk-button sk-small sk-primary'])[2]");
+    By OK_BUTTON = By.xpath("(//button[@class='sk-button sk-small sk-primary'])[4]");
     By Click_Edit = By.xpath("(//button[@class='sk-button sk-round sk-no-shadow'])[3]");
     By WHATSAPP_ASSISTANT = By.xpath("//b[text()='WhatsApp Assistant']");
     By APPROVER = By.xpath("//b[text()='Approver']");
