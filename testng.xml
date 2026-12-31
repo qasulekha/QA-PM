@@ -10,7 +10,7 @@
 		<classes>
 
 
-	       <class name="biz.promanage.tests.LeadPageTest" />
+	        <class name="biz.promanage.tests.LeadPageTest" />
 			<class name="biz.promanage.tests.UserLoginTest" />
 		    <class name="biz.promanage.tests.GlobalFilterTest" />
 			<class name="biz.promanage.tests.LeaderBoardPageTest" />
@@ -25,7 +25,7 @@
 		    <class name="biz.promanage.tests.UserSettingTest" />
 		    <class name="biz.promanage.tests.InsightsCallsTest" />
 		    <class name="biz.promanage.tests.InsightsReviewsTest" />
-
+		    <class name="biz.promanage.tests.ReviewAutomationTest" />
 
 		</classes>
 	</test>
